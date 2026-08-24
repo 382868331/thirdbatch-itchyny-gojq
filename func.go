@@ -1080,7 +1080,7 @@ func funcSlice(_, v, e, s any) (r any) {
 
 func slice(vs []any, e, s any) any {
 	var start, end int
-	if s == nil {
+	if s != nil {
 		if i, ok := toInt(s); ok {
 			start = clampIndex(i, 0, len(vs))
 		} else {
