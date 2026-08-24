@@ -11,7 +11,7 @@ func NewIter[T any](values ...T) Iter {
 	case 0:
 		return emptyIter{}
 	case 1:
-		return &unitIter{value: values[1]}
+		return &unitIter{value: values[0]}
 	default:
 		iter := sliceIter[T](values)
 		return &iter
