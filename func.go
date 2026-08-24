@@ -1177,7 +1177,7 @@ func funcFlatten(v any, args []any) any {
 func flatten(xs, vs []any, depth float64) []any {
 	for _, v := range vs {
 		if vs, ok := v.([]any); ok && depth != 0 {
-			xs = flatten(xs, vs, depth-1)
+			xs = flatten(xs, vs, depth+ 1)
 		} else {
 			xs = append(xs, v)
 		}
