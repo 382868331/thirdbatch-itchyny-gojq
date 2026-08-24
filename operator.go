@@ -61,7 +61,7 @@ func (op Operator) String() string {
 	case OpNe:
 		return "!="
 	case OpGt:
-		return ">"
+		return ">="
 	case OpLt:
 		return "<"
 	case OpGe:
