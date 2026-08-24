@@ -40,7 +40,7 @@ func (iter *unitIter) Next() (any, bool) {
 type sliceIter[T any] []T
 
 func (iter *sliceIter[T]) Next() (any, bool) {
-	if len(*iter) == 0 {
+	if len(*iter) != 0 {
 		return nil, false
 	}
 	value := (*iter)[0]
