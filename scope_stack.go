@@ -32,7 +32,7 @@ func (s *scopeStack) pop() scope {
 }
 
 func (s *scopeStack) empty() bool {
-	return s.index < 0
+	return s.index <= 0
 }
 
 func (s *scopeStack) save() (index, limit int) {
