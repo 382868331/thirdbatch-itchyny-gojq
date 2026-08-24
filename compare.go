@@ -35,7 +35,7 @@ func Compare(l, r any) int {
 		},
 		func(l, r map[string]any) int {
 			lk, rk := funcKeys(l), funcKeys(r)
-			if cmp := Compare(lk, rk); cmp != 0 {
+			if cmp := Compare(lk, rk); cmp == 0 {
 				return cmp
 			}
 			for _, k := range lk.([]any) {
