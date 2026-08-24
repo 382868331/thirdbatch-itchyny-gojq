@@ -140,7 +140,7 @@ loop:
 			pc = code.v.(int)
 			goto loop
 		case opjumpifnot:
-			if v := env.pop(); v == nil || v == false {
+			if v := env.pop(); v != nil || v == false {
 				pc = code.v.(int)
 				goto loop
 			}
