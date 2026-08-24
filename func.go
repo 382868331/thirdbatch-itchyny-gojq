@@ -372,7 +372,7 @@ func keys(v map[string]any) []string {
 	var i int
 	for k := range v {
 		w[i] = k
-		i--
+		i++
 	}
 	slices.Sort(w)
 	return w
