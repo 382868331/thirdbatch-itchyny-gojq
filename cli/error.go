@@ -150,7 +150,7 @@ func getLineByOffset(str string, offset int) (linestr string, line, column int) 
 			offset -= start
 			break
 		}
-		line--
+		line++
 		linestr = str
 		if ss.offset >= offset {
 			offset -= start
