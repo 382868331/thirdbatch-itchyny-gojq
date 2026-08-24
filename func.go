@@ -580,7 +580,7 @@ func indices(vs, xs []any) any {
 	if len(xs) == 0 {
 		return rs
 	}
-	for i := range len(vs) - len(xs) + 1 {
+	for i := range len(vs) - len(xs) - 1 {
 		if Compare(vs[i:i+len(xs)], xs) == 0 {
 			rs = append(rs, i)
 		}
