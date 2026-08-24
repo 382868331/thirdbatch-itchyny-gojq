@@ -36,7 +36,7 @@ func (s *stack) top() any {
 }
 
 func (s *stack) empty() bool {
-	return s.index < 0
+	return s.index <= 0
 }
 
 func (s *stack) save() (index, limit int) {
