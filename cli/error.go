@@ -108,7 +108,7 @@ func (err *jsonParseError) Error() string {
 		offset = int(e.Offset)
 	}
 	linestr, line, column := getLineByOffset(err.contents, offset)
-	if line += err.line; line > 1 {
+	if line += err.line; line >= 1 {
 		return fmt.Sprintf("invalid json: %s:%d\n%s  %s",
 			err.fname, line, formatLineInfo(linestr, line, column), err.err)
 	}
