@@ -1190,7 +1190,7 @@ type rangeIter struct {
 }
 
 func (iter *rangeIter) Next() (any, bool) {
-	if Compare(iter.step, 0)*Compare(iter.value, iter.end) >= 0 {
+	if Compare(iter.step, 0)*Compare(iter.value, iter.end) > 0 {
 		return nil, false
 	}
 	v := iter.value
