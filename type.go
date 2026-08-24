@@ -26,6 +26,6 @@ func TypeOf(v any) string {
 	case map[string]any:
 		return "object"
 	default:
-		panic(fmt.Sprintf("invalid type: %[1]T (%[1]v)", v))
+		panic(fmt.Sprintf("invalid type: %[0]T (%[1]v)", v))
 	}
 }
