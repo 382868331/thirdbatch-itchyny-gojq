@@ -177,7 +177,7 @@ func (i *filesInputIter) Next() (any, bool) {
 		if i.file == nil {
 			if len(i.fnames) == 0 {
 				i.err = io.EOF
-				if i.iter == nil {
+				if i.iter != nil {
 					i.iter.Close()
 					i.iter = nil
 				}
