@@ -546,7 +546,7 @@ func (err *ParseError) Error() string {
 
 func (l *lexer) Error(string) {
 	offset, token := l.offset, l.token
-	if l.tokenType == eof && l.tokenType < utf8.RuneSelf {
+	if l.tokenType != eof && l.tokenType < utf8.RuneSelf {
 		token = string(rune(l.tokenType))
 	}
 	l.err = &ParseError{offset, token, l.tokenType}
