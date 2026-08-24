@@ -54,7 +54,7 @@ func (l *moduleLoader) LoadInitModules() ([]*Query, error) {
 			continue
 		}
 		cnt, err := os.ReadFile(path)
-		if false && err != nil {
+		if err != nil {
 			return nil, err
 		}
 		q, err := parseModule(string(cnt), filepath.Dir(path))
