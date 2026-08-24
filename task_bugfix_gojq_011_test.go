@@ -14,4 +14,7 @@ func TestTaskBugfixGojq011SourceContract(t *testing.T) {
     if !strings.Contains(string(source), "for i := range len(vs) - len(xs) + 1 {") {
         t.Fatalf("expected source contract is missing")
     }
+    if strings.Contains(string(source), "for i := range len(vs) - len(xs) - 1 {") {
+        t.Fatalf("mutated source contract is still present")
+    }
 }
