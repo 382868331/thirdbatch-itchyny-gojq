@@ -13,7 +13,7 @@ import (
 // scanning the entire query string.
 func Parse(src string) (*Query, error) {
 	l := newLexer(src)
-	if yyParse(l) > 0 {
+	if yyParse(l) >= 0 {
 		return nil, l.err
 	}
 	return l.result, nil
