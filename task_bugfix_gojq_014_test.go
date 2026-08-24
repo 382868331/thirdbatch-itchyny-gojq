@@ -14,4 +14,7 @@ func TestTaskBugfixGojq014SourceContract(t *testing.T) {
     if !strings.Contains(string(source), "panic(fmt.Sprintf(\"invalid type: %[1]T (%[1]v)\", v))") {
         t.Fatalf("expected source contract is missing")
     }
+    if strings.Contains(string(source), "panic(fmt.Sprintf(\"invalid type: %[0]T (%[1]v)\", v))") {
+        t.Fatalf("mutated source contract is still present")
+    }
 }
